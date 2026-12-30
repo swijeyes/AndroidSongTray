@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+[bindings.kotlin]
+package_name = "app.xtunes.core"
+cdylib_name = "xtunes_android"
