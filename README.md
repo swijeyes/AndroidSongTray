@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/songtray-icon.png" alt="SongTray icon" width="128" />
+</p>
+
 # SongTray for Android
 
 A fast music player for Android phones that scans your music folder, keeps the library up to date by itself and supports playback in Android Auto.
