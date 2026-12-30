@@ -6,6 +6,10 @@
 
 A fast music player for Android phones that scans your music folder, keeps the library up to date by itself and supports playback in Android Auto.
 
+<p align="center">
+  <img src="assets/songtray-android-collage.png" alt="SongTray for Android screenshots: Songs, Now Playing, Albums, Playlists, Settings and Equalizer" width="840" />
+</p>
+
 ## What it does
 
 - **Playback** (Media3 ExoPlayer):
